@@ -14,6 +14,10 @@
   <img src="https://img.shields.io/badge/LinkedIn-davidmangueira-161B22?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn">
 </a>
 
+<a href="https://davidmtp58.github.io/">
+  <img src="https://img.shields.io/badge/Portfolio-PT%20%7C%20EN-58A6FF?style=flat-square&logo=githubpages&logoColor=white" alt="Portfólio / Portfolio">
+</a>
+
 <img src="https://komarev.com/ghpvc/?username=Davidmtp58&style=flat-square&color=161B22&label=Profile+Views" alt="Profile Views">
 
 </div>
@@ -346,6 +350,10 @@ CAREER PATH
 
 <a href="https://www.linkedin.com/in/davidmangueira/">
   <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn">
+</a>
+
+<a href="https://davidmtp58.github.io/">
+  <img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=githubpages&logoColor=58A6FF" alt="Portfólio / Portfolio">
 </a>
 
 <a href="mailto:dmtppb@gmail.com">
